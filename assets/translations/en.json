@@ -1,0 +1,12 @@
+{
+  "app_title": "Notice 101",
+  "notices": "Notices",
+  "no_notices": "No notices available.",
+  "search_placeholder": "Search notices...",
+  "filter_all": "All",
+  "filter_academic": "Academic",
+  "filter_administrative": "Administrative",
+  "filter_events": "Events",
+  "retry": "Retry",
+  "something_went_wrong": "Something went wrong."
+}

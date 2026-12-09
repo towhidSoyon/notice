@@ -1,0 +1,12 @@
+{
+  "app_title": "নোটিশ ১০১",
+  "notices": "নোটিশসমূহ",
+  "no_notices": "কোনো নোটিশ পাওয়া যায়নি।",
+  "search_placeholder": "নোটিশ খুঁজুন...",
+  "filter_all": "সকল",
+  "filter_academic": "একাডেমিক",
+  "filter_administrative": "প্রশাসনিক",
+  "filter_events": "ইভেন্ট",
+  "retry": "পুনরায় চেষ্টা করুন",
+  "something_went_wrong": "কিছু ভুল হয়েছে।"
+}
