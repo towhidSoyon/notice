@@ -6,6 +6,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'app.dart';
 import 'core/localization/locale_constants.dart';
 import 'core/storage/shared_prefs_provider.dart';
+import 'features/notices/data/datasources/notice_datasource_providers.dart';
+import 'features/notices/domain/repositories/notice_repository.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -21,6 +23,9 @@ Future<void> main() async {
       child: ProviderScope(
         overrides: [
           sharedPreferencesProvider.overrideWithValue(sharedPreferences),
+          noticeRepositoryProvider.overrideWith(
+            (ref) => ref.watch(noticeRepositoryImplProvider),
+          ),
         ],
         child: const NoticeApp(),
       ),

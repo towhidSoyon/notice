@@ -1,0 +1,122 @@
+[
+  {
+    "id": "n_001",
+    "category": "classes",
+    "title_en": "Mid-Term Class Reschedule Notice",
+    "title_bn": "মিড-টার্ম ক্লাস সময়সূচী পরিবর্তন নোটিশ",
+    "body_en": "Please note that all Computer Science classes scheduled for this Thursday have been moved to Room 402.",
+    "body_bn": "এতদ্বারা জানানো যাচ্ছে যে এই বৃহস্পতিবারের সমস্ত কম্পিউটার সায়েন্স ক্লাস রুম ৪০২-এ স্থানান্তরিত করা হয়েছে।",
+    "published_at": "2025-05-10T09:00:00Z",
+    "is_read": false
+  },
+  {
+    "id": "n_002",
+    "category": "exams",
+    "title_en": "Final Examination Schedule Spring 2025",
+    "title_bn": "চূড়ান্ত পরীক্ষা সময়সূচী স্প্রিং ২০২৫",
+    "body_en": "The final examination routine for Spring 2025 semester has been published. Check your student portal.",
+    "body_bn": "স্প্রিং ২০২৫ সেমিস্টারের চূড়ান্ত পরীক্ষার রুটিন প্রকাশিত হয়েছে। স্টুডেন্ট পোর্টাল চেক করুন।",
+    "published_at": "2025-05-09T14:30:00Z",
+    "is_read": false
+  },
+  {
+    "id": "n_003",
+    "category": "general",
+    "title_en": "Campus Maintenance & Library Hours",
+    "title_bn": "ক্যাম্পাস রক্ষণাবেক্ষণ ও লাইব্রেরী সময়সূচী",
+    "body_en": "The central library will remain open until 10:00 PM during exam week. Campus Wi-Fi maintenance is on Friday.",
+    "body_bn": "পরীক্ষার সপ্তাহে কেন্দ্রীয় লাইব্রেরী রাত ১০:০০ টা পর্যন্ত খোলা থাকবে। শুক্রবার ক্যাম্পাস ওয়াই-ফাই রক্ষণাবেক্ষণ করা হবে।",
+    "published_at": "2025-05-08T11:15:00Z",
+    "is_read": true
+  },
+  {
+    "id": "n_004",
+    "category": "classes",
+    "title_en": "Lab Assignment Submission Deadline",
+    "title_bn": "ল্যাব অ্যাসাইনমেন্ট জমা দেওয়ার শেষ তারিখ",
+    "body_en": "All Data Structures lab reports must be submitted online by Sunday 11:59 PM.",
+    "body_bn": "সমস্ত ডাটা স্ট্রাকচার ল্যাব রিপোর্ট রবিবার রাত ১১:৫৯ মিনিটের মধ্যে অনলাইনে জমা দিতে হবে।",
+    "published_at": "2025-05-07T16:45:00Z",
+    "is_read": false
+  },
+  {
+    "id": "n_005",
+    "category": "general",
+    "title_en": "Annual Sports & Cultural Week 2025",
+    "title_bn": "বার্ষিক ক্রীড়া ও সাংস্কৃতিক সপ্তাহ ২০২৫",
+    "body_en": "Registration for annual indoor sports and cultural competitions is now open. Contact student advisor.",
+    "body_bn": "বার্ষিক ইনডোর খেলাধুলা ও সাংস্কৃতিক প্রতিযোগিতার জন্য নিবন্ধন এখন শুরু হয়েছে। স্টুডেন্ট এডভাইজারের সাথে যোগাযোগ করুন।",
+    "published_at": "2025-05-06T10:00:00Z",
+    "is_read": true
+  },
+  {
+    "id": "n_006",
+    "category": "exams",
+    "title_en": "Admit Card Distribution for Midterms",
+    "title_bn": "মিডটার্মের এডমিট কার্ড বিতরণ",
+    "body_en": "Admit cards for upcoming midterm examinations will be distributed from the accounts office starting Monday.",
+    "body_bn": "আসন্ন মিডটার্ম পরীক্ষার এডমিট কার্ড আগামী সোমবার থেকে অ্যাকাউন্টস অফিস থেকে বিতরণ করা হবে।",
+    "published_at": "2025-05-05T08:30:00Z",
+    "is_read": false
+  },
+  {
+    "id": "n_007",
+    "category": "classes",
+    "title_en": "Guest Lecture on Artificial Intelligence",
+    "title_bn": "কৃত্রিম বুদ্ধিমত্তার উপর বিশেষ বক্তৃতা",
+    "body_en": "A special guest lecture on Generative AI will be held in the Main Auditorium on Wednesday at 2:00 PM.",
+    "body_bn": "জেনারেটিভ এআই এর ওপর একটি বিশেষ গেস্ট লেকচার আগামী বুধবার দুপুর ২:০০ টায় প্রধান মিলনায়তনে অনুষ্ঠিত হবে।",
+    "published_at": "2025-05-04T13:00:00Z",
+    "is_read": false
+  },
+  {
+    "id": "n_008",
+    "category": "general",
+    "title_en": "Scholarship Application Form Available",
+    "title_bn": "মেধাভিত্তিক বৃত্তির আবেদনপত্র প্রকাশ",
+    "body_en": "Merit scholarship applications for the upcoming semester are available at the administration desk.",
+    "body_bn": "আগামী সেমিস্টারের মেধাভিত্তিক বৃত্তির আবেদনপত্র অ্যাডমিনিস্ট্রেশন ডেস্কে পাওয়া যাচ্ছে।",
+    "published_at": "2025-05-03T15:20:00Z",
+    "is_read": true
+  },
+  {
+    "id": "n_009",
+    "category": "exams",
+    "title_en": "Retake Examination Registration Notice",
+    "title_bn": "রিটেক পরীক্ষা নিবন্ধনের নোটিশ",
+    "body_en": "Students wishing to retake previous courses must register at the exam controller office before May 20.",
+    "body_bn": "পূর্ববর্তী কোর্স রিটেক দিতে ইচ্ছুক শিক্ষার্থীদের ২০ মে এর আগে পরীক্ষা নিয়ন্ত্রক অফিসে নিবন্ধন করতে হবে।",
+    "published_at": "2025-05-02T09:10:00Z",
+    "is_read": false
+  },
+  {
+    "id": "n_010",
+    "category": "classes",
+    "title_en": "Software Engineering Project Review",
+    "title_bn": "সফটওয়্যার ইঞ্জিনিয়ারিং প্রজেক্ট রিভিউ",
+    "body_en": "Final project progress review for Software Engineering will take place on Saturday in Lab 3.",
+    "body_bn": "সফটওয়্যার ইঞ্জিনিয়ারিংয়ের চূড়ান্ত প্রজেক্ট অগ্রগতি পর্যালোচনা আগামী শনিবার ল্যাব ৩-এ অনুষ্ঠিত হবে।",
+    "published_at": "2025-05-01T11:00:00Z",
+    "is_read": false
+  },
+  {
+    "id": "n_011",
+    "category": "general",
+    "title_en": "Student Club Registration Spring 2025",
+    "title_bn": "স্টুডেন্ট ক্লাব নিবন্ধন স্প্রিং ২০২৫",
+    "body_en": "All official student clubs are inviting new members. Booths are set up at the central plaza.",
+    "body_bn": "সমস্ত অফিসিয়াল স্টুডেন্ট ক্লাব নতুন সদস্যদের আমন্ত্রণ জানাচ্ছে। কেন্দ্রীয় প্লাজায় বুথ স্থাপন করা হয়েছে।",
+    "published_at": "2025-04-30T14:00:00Z",
+    "is_read": true
+  },
+  {
+    "id": "n_012",
+    "category": "exams",
+    "title_en": "Grade Publication Notice for Fall Semester",
+    "title_bn": "ফল সেমিস্টারের ফলাফল প্রকাশের নোটিশ",
+    "body_en": "Official grade sheets for the previous semester have been finalized and published online.",
+    "body_bn": "পূর্ববর্তী সেমিস্টারের অফিসিয়াল গ্রেড শিট চূড়ান্ত করে অনলাইনে প্রকাশ করা হয়েছে।",
+    "published_at": "2025-04-28T10:30:00Z",
+    "is_read": false
+  }
+]
