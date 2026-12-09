@@ -104,11 +104,9 @@ void main() {
     expect(find.byType(UnreadCountBadge), findsOneWidget);
     expect(find.byType(NoticeCard), findsNWidgets(2));
 
-    // Tap on unread notice card to expand
     await tester.tap(find.text('Math Class Moved'));
     await tester.pumpAndSettle();
 
-    // Verify body content is visible
     expect(find.text('Math class will be held in Room 101.'), findsOneWidget);
   });
 }

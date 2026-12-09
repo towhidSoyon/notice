@@ -32,7 +32,6 @@ class NoticeRepositoryImpl implements NoticeRepository {
         );
       }
     } catch (_) {
-      // Handle missing or corrupted local data gracefully by clearing corrupted data
       try {
         sharedPreferences.remove(_readStatusStorageKey);
       } catch (_) {}
@@ -74,7 +73,6 @@ class NoticeRepositoryImpl implements NoticeRepository {
         if (localStatuses.containsKey(notice.id)) {
           return notice.copyWith(isRead: localStatuses[notice.id]!);
         }
-        // New notices without stored read status use API's initial is_read value
         return notice;
       }).toList();
 
@@ -102,7 +100,6 @@ class NoticeRepositoryImpl implements NoticeRepository {
         throw const ServerException('Invalid response format');
       }
 
-      // Update local storage only after successful API save
       final localStatuses = _loadLocalReadStatuses();
       localStatuses[id] = true;
       await _saveLocalReadStatuses(localStatuses);
@@ -132,7 +129,6 @@ class NoticeRepositoryImpl implements NoticeRepository {
         throw const ServerException('Invalid response format');
       }
 
-      // Update local storage for all fetched notices after successful save
       final allNotices = await getNotices();
       final localStatuses = _loadLocalReadStatuses();
       for (final notice in allNotices) {

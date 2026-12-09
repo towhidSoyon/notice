@@ -51,7 +51,6 @@ class MockNoticeInterceptor extends Interceptor {
     if (path.startsWith('/notices') || path == 'notices') {
       await Future.delayed(debugController.delayMode.duration);
 
-      // GET /notices or GET /notices?filter=unread
       if (options.method == 'GET' &&
           (path == '/notices' || path == '/notices/')) {
         if (debugController.failNextLoadOnce) {
@@ -105,7 +104,6 @@ class MockNoticeInterceptor extends Interceptor {
         );
       }
 
-      // POST /notices/{id}/read
       if (options.method == 'POST' &&
           path.endsWith('/read') &&
           !path.contains('read-all')) {
@@ -127,7 +125,6 @@ class MockNoticeInterceptor extends Interceptor {
         await _ensureNoticesLoaded();
 
         final segments = path.split('/');
-        // e.g. ["", "notices", "n_001", "read"]
         final id = segments.length >= 3 ? segments[segments.length - 2] : '';
 
         final noticeIndex = _inMemoryNotices!.indexWhere((n) => n['id'] == id);
@@ -156,7 +153,6 @@ class MockNoticeInterceptor extends Interceptor {
         );
       }
 
-      // POST /notices/read-all
       if (options.method == 'POST' &&
           (path.endsWith('/read-all') || path.endsWith('/read-all/'))) {
         if (debugController.failNextSaveOnce) {

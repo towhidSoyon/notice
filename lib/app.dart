@@ -14,18 +14,12 @@ class NoticeApp extends ConsumerWidget {
     return MaterialApp.router(
       title: 'Notice 101',
       debugShowCheckedModeBanner: false,
-
-      // EasyLocalization configuration
       localizationsDelegates: context.localizationDelegates,
       supportedLocales: context.supportedLocales,
       locale: context.locale,
-
-      // Theme configuration
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
       themeMode: ThemeMode.system,
-
-      // GoRouter configuration
       routerConfig: router,
     );
   }
