@@ -1,14 +1,22 @@
 import 'package:dio/dio.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:riverpod_annotation/riverpod_annotation.dart';
 import '../../../../core/storage/shared_prefs_provider.dart';
 import '../../domain/repositories/notice_repository.dart';
 import '../repositories/notice_repository_impl.dart';
 import 'mock_api_debug_controller.dart';
 import 'mock_notice_interceptor.dart';
 
-final mockApiDebugControllerProvider = Provider<MockApiDebugController>((ref) {
-  return MockApiDebugController();
-});
+part 'notice_datasource_providers.g.dart';
+
+@riverpod
+MockApiDebugController mockApiDebugController(Ref ref) {
+  return MockApiDebugController(
+    onUpdate: () {
+      ref.notifyListeners();
+    },
+  );
+}
 
 final mockNoticeInterceptorProvider = Provider<MockNoticeInterceptor>((ref) {
   final debugController = ref.watch(mockApiDebugControllerProvider);

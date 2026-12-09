@@ -70,138 +70,148 @@ class NoticeCard extends StatelessWidget {
         ),
         child: ClipRRect(
           borderRadius: BorderRadius.circular(AppSpacing.radiusMd),
-          child: IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                if (isUnread) Container(width: 4, color: AppColors.primary),
-                Expanded(
-                  child: InkWell(
-                    onTap: onTap,
-                    child: Padding(
-                      padding: const EdgeInsets.all(AppSpacing.lg),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
+          child: Stack(
+            children: [
+              InkWell(
+                onTap: onTap,
+                child: Padding(
+                  padding: const EdgeInsets.all(AppSpacing.lg),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
                         children: [
-                          Row(
-                            children: [
-                              Icon(
-                                _getCategoryIcon(notice.category),
-                                size: 18,
-                                color: isUnread
-                                    ? AppColors.primary
-                                    : (isDark
-                                          ? AppColors.mutedTextDark
-                                          : AppColors.mutedTextLight),
-                              ),
-                              const SizedBox(width: AppSpacing.xs),
-                              Text(
-                                notice.category.toUpperCase(),
-                                style: TextStyle(
-                                  fontSize: 11,
-                                  fontWeight: FontWeight.bold,
-                                  letterSpacing: 0.5,
-                                  color: isUnread
-                                      ? AppColors.primary
-                                      : (isDark
-                                            ? AppColors.mutedTextDark
-                                            : AppColors.mutedTextLight),
-                                ),
-                              ),
-                              const SizedBox(width: AppSpacing.sm),
-                              if (isUnread)
-                                Container(
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 6,
-                                    vertical: 2,
-                                  ),
-                                  decoration: BoxDecoration(
-                                    color: AppColors.primary,
-                                    borderRadius: BorderRadius.circular(4),
-                                  ),
-                                  child: Text(
-                                    'unread_badge'.tr(),
-                                    style: const TextStyle(
-                                      color: Colors.white,
-                                      fontSize: 10,
-                                      fontWeight: FontWeight.bold,
-                                    ),
-                                  ),
-                                ),
-                              const Spacer(),
-                              Text(
-                                formattedDate,
-                                style: TextStyle(
-                                  fontSize: 12,
-                                  color: isDark
+                          Icon(
+                            _getCategoryIcon(notice.category),
+                            size: 18,
+                            color: isUnread
+                                ? AppColors.primary
+                                : (isDark
                                       ? AppColors.mutedTextDark
-                                      : AppColors.mutedTextLight,
+                                      : AppColors.mutedTextLight),
+                          ),
+                          const SizedBox(width: AppSpacing.xs),
+                          Text(
+                            notice.category.toUpperCase(),
+                            style: TextStyle(
+                              fontSize: 11,
+                              fontWeight: FontWeight.bold,
+                              letterSpacing: 0.5,
+                              color: isUnread
+                                  ? AppColors.primary
+                                  : (isDark
+                                        ? AppColors.mutedTextDark
+                                        : AppColors.mutedTextLight),
+                            ),
+                          ),
+                          const SizedBox(width: AppSpacing.sm),
+                          if (isUnread)
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 6,
+                                vertical: 2,
+                              ),
+                              decoration: BoxDecoration(
+                                color: AppColors.primary,
+                                borderRadius: BorderRadius.circular(4),
+                              ),
+                              child: Text(
+                                'unread_badge'.tr(),
+                                style: const TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 10,
+                                  fontWeight: FontWeight.bold,
                                 ),
                               ),
-                            ],
-                          ),
-                          const SizedBox(height: AppSpacing.sm),
-                          Row(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Expanded(
-                                child: Text(
-                                  title,
-                                  style: theme.textTheme.titleMedium?.copyWith(
-                                    fontWeight: isUnread
-                                        ? FontWeight.bold
-                                        : FontWeight.w500,
-                                    color: isDark
-                                        ? AppColors.lightText
-                                        : AppColors.darkText,
-                                  ),
-                                ),
-                              ),
-                              const SizedBox(width: AppSpacing.sm),
-                              Icon(
-                                isExpanded
-                                    ? Icons.keyboard_arrow_up_rounded
-                                    : Icons.keyboard_arrow_down_rounded,
-                                color: isDark
-                                    ? AppColors.mutedTextDark
-                                    : AppColors.mutedTextLight,
-                              ),
-                            ],
-                          ),
-                          AnimatedSize(
-                            duration: const Duration(milliseconds: 250),
-                            curve: Curves.easeInOutCubic,
-                            child: isExpanded
-                                ? Column(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      const SizedBox(height: AppSpacing.md),
-                                      const Divider(height: 1),
-                                      const SizedBox(height: AppSpacing.md),
-                                      Text(
-                                        body,
-                                        style: theme.textTheme.bodyMedium
-                                            ?.copyWith(
-                                              height: 1.5,
-                                              color: isDark
-                                                  ? AppColors.lightText
-                                                        .withValues(alpha: 0.9)
-                                                  : AppColors.darkText
-                                                        .withValues(alpha: 0.9),
-                                            ),
-                                      ),
-                                    ],
-                                  )
-                                : const SizedBox.shrink(),
+                            ),
+                          const Spacer(),
+                          Text(
+                            formattedDate,
+                            style: TextStyle(
+                              fontSize: 12,
+                              color: isDark
+                                  ? AppColors.mutedTextDark
+                                  : AppColors.mutedTextLight,
+                            ),
                           ),
                         ],
+                      ),
+                      const SizedBox(height: AppSpacing.sm),
+                      Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Expanded(
+                            child: Text(
+                              title,
+                              style: theme.textTheme.titleMedium?.copyWith(
+                                fontWeight: isUnread
+                                    ? FontWeight.bold
+                                    : FontWeight.w500,
+                                color: isDark
+                                    ? AppColors.lightText
+                                    : AppColors.darkText,
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: AppSpacing.sm),
+                          Icon(
+                            isExpanded
+                                ? Icons.keyboard_arrow_up_rounded
+                                : Icons.keyboard_arrow_down_rounded,
+                            color: isDark
+                                ? AppColors.mutedTextDark
+                                : AppColors.mutedTextLight,
+                          ),
+                        ],
+                      ),
+                      AnimatedSize(
+                        duration: const Duration(milliseconds: 250),
+                        curve: Curves.easeInOutCubic,
+                        child: isExpanded
+                            ? Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  const SizedBox(height: AppSpacing.md),
+                                  const Divider(height: 1),
+                                  const SizedBox(height: AppSpacing.md),
+                                  Text(
+                                    body,
+                                    style: theme.textTheme.bodyMedium?.copyWith(
+                                      height: 1.5,
+                                      color: isDark
+                                          ? AppColors.lightText.withValues(
+                                              alpha: 0.9,
+                                            )
+                                          : AppColors.darkText.withValues(
+                                              alpha: 0.9,
+                                            ),
+                                    ),
+                                  ),
+                                ],
+                              )
+                            : const SizedBox.shrink(),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              if (isUnread)
+                Positioned(
+                  top: 0,
+                  bottom: 0,
+                  left: 0,
+                  width: 4,
+                  child: Container(
+                    decoration: BoxDecoration(
+                      color: AppColors.primary,
+                      borderRadius: const BorderRadius.only(
+                        topLeft: Radius.circular(AppSpacing.radiusMd),
+                        bottomLeft: Radius.circular(AppSpacing.radiusMd),
                       ),
                     ),
                   ),
                 ),
-              ],
-            ),
+            ],
           ),
         ),
       ),

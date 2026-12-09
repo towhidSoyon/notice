@@ -53,30 +53,11 @@ class DebugPanelSheet extends ConsumerWidget {
               const Divider(),
               const SizedBox(height: AppSpacing.sm),
               SwitchListTile(
-                title: Text('debug_fail_load'.tr()),
-                subtitle: const Text('Simulate 500 error on next GET /notices'),
-                value: debugController.failNextLoadOnce,
-                onChanged: (value) {
-                  debugController.failNextLoadOnce = value;
-                  ref.read(noticesControllerProvider.notifier).refreshNotices();
-                },
-              ),
-              SwitchListTile(
-                title: Text('debug_fail_save'.tr()),
-                subtitle: const Text('Simulate 500 error on next POST read'),
-                value: debugController.failNextSaveOnce,
-                onChanged: (value) {
-                  debugController.failNextSaveOnce = value;
-                  ref.invalidate(mockApiDebugControllerProvider);
-                },
-              ),
-              SwitchListTile(
                 title: Text('debug_empty_list'.tr()),
                 subtitle: const Text('Return empty notices list from server'),
                 value: debugController.simulateEmptyResponse,
                 onChanged: (value) {
                   debugController.simulateEmptyResponse = value;
-                  ref.read(noticesControllerProvider.notifier).refreshNotices();
                 },
               ),
               const SizedBox(height: AppSpacing.sm),
@@ -102,7 +83,6 @@ class DebugPanelSheet extends ConsumerWidget {
                 selected: {debugController.delayMode},
                 onSelectionChanged: (Set<MockDelayMode> newSelection) {
                   debugController.delayMode = newSelection.first;
-                  ref.invalidate(mockApiDebugControllerProvider);
                 },
               ),
               const SizedBox(height: AppSpacing.lg),
