@@ -22,29 +22,14 @@ Notice 101 is designed to demonstrate professional Flutter development standards
 
 ---
 
-## 3. Screenshots & Visual Walkthrough
+## 3. Screenshots
 
-Below is the complete visual walkthrough of the application across different states, filters, and debug configurations, referencing all captured screenshots:
-
-| Notice Feed (Home) | Expanded Notice Card |
-| :-----------------: | :------------------: |
-| ![Notice Feed](screenshots/Screenshot_20261209_142137.png) | ![Expanded Notice](screenshots/Screenshot_20261209_142151.png) |
-| *Main dashboard showing all notices with unread indicator badges.* | *Expanded notice view showing body content and automatic read update.* |
-
-| Unread Notices Filter | Debug Control Panel |
-| :-------------------: | :-----------------: |
-| ![Unread Filter](screenshots/Screenshot_20261209_142157.png) | ![Debug Panel](screenshots/Screenshot_20261209_142206.png) |
-| *Filtered view showing only unread notices.* | *Interactive mock API debug sheet for latency & failure injection.* |
-
-| Category Filtering | Detailed Notice Inspection |
-| :----------------: | :------------------------: |
-| ![Category Filter](screenshots/Screenshot_20261209_142214.png) | ![Detailed Inspection](screenshots/Screenshot_20261209_142224.png) |
-| *Filtering notices by specific academic categories.* | *Inspecting notice metadata, timestamps, and priority badges.* |
-
-| Error Simulation / Rollback | Final State / Refreshed Feed |
-| :-------------------------: | :--------------------------: |
-| ![Error State](screenshots/Screenshot_20261209_142237.png) | ![Final State](screenshots/Screenshot_20261209_142251.png) |
-| *Simulated server save failure with optimistic rollback and retry action.* | *Successfully synchronized feed after state resolution.* |
+| | |
+|:---:|:---:|
+| ![Screenshot 1](screenshots/Screenshot_20261209_142137.png) | ![Screenshot 2](screenshots/Screenshot_20261209_142151.png) |
+| ![Screenshot 3](screenshots/Screenshot_20261209_142157.png) | ![Screenshot 4](screenshots/Screenshot_20261209_142206.png) |
+| ![Screenshot 5](screenshots/Screenshot_20261209_142214.png) | ![Screenshot 6](screenshots/Screenshot_20261209_142224.png) |
+| ![Screenshot 7](screenshots/Screenshot_20261209_142237.png) | ![Screenshot 8](screenshots/Screenshot_20261209_142251.png) |
 
 ---
 
@@ -110,14 +95,14 @@ test/
             ├── notices_controller_test.dart
             └── notices_screen_test.dart
 screenshots/
-├── Screenshot_20261209_142137.png         # Notice Feed (Home)
-├── Screenshot_20261209_142151.png         # Expanded Notice Card
-├── Screenshot_20261209_142157.png         # Unread Notices Filter
-├── Screenshot_20261209_142206.png         # Debug Control Panel
-├── Screenshot_20261209_142214.png         # Category Filtering
-├── Screenshot_20261209_142224.png         # Detailed Notice Inspection
-├── Screenshot_20261209_142237.png         # Error Simulation / Rollback
-└── Screenshot_20261209_142251.png         # Final State / Refreshed Feed
+├── Screenshot_20261209_142137.png
+├── Screenshot_20261209_142151.png
+├── Screenshot_20261209_142157.png
+├── Screenshot_20261209_142206.png
+├── Screenshot_20261209_142214.png
+├── Screenshot_20261209_142224.png
+├── Screenshot_20261209_142237.png
+└── Screenshot_20261209_142251.png
 ```
 
 ---
